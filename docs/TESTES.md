@@ -50,7 +50,7 @@ Para isso existe a parte 2.
 Abra o site com `?debug` no fim do endereço:
 
 ```
-https://gabriellacmaciel.github.io/mundo-swarttz/?debug
+https://gabriellacunhaa.github.io/mundo-swarttz/?debug
 ```
 
 Aparece uma caixinha escura no canto de cima com o que está acontecendo por trás. Como ler:

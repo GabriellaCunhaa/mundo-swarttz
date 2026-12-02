@@ -1,7 +1,7 @@
 // ===== Modo de diagnóstico (?debug) =====
 // Serve para TESTAR EM APARELHOS DE VERDADE (celular, tablet, outro notebook): mostra, num cantinho da tela, o que está acontecendo por trás
 // (quadros por segundo, resolução, placa de vídeo, erros) e tem um botão que copia tudo num texto, pronto para colar numa conversa ou issue.
-// Como usar: abra o site com ?debug no fim do endereço, por exemplo  https://gabriellacmaciel.github.io/mundo-swarttz/?debug
+// Como usar: abra o site com ?debug no fim do endereço, por exemplo  https://gabriellacunhaa.github.io/mundo-swarttz/?debug
 // SEM ?debug este arquivo não faz NADA (a primeira linha de código já sai da função): visitantes normais nunca veem nem pagam por isto.
 //
 // CONCEITO: "observabilidade". Em vez de adivinhar por que o site está lento num celular que você não tem na mão, o próprio site conta.

@@ -5,7 +5,7 @@
 // VERSÃO do portfólio, no padrão SemVer: MAJOR.MINOR.PATCH (veja o README, seção "Versionamento", e o CHANGELOG.md).
 // NÃO edite na mão: use `node scripts/bump-version.js patch|minor|major` (ou a ação "Lançar nova versão" no GitHub), que troca este número, o ?v= do index.html e o rodapé da versão simples juntos.
 const VERSION = '1.7.0';
-const CHANGELOG_URL = 'https://github.com/GabriellaCMaciel/mundo-swarttz/blob/main/CHANGELOG.md';
+const CHANGELOG_URL = 'https://github.com/GabriellaCunhaa/mundo-swarttz/blob/main/CHANGELOG.md';
 try { console.info('Mundo Swarttz v' + VERSION); } catch (e) { /* sem console: tudo bem */ }
 
 // Imagens (ficam na pasta assets/)
@@ -16,14 +16,14 @@ const ASSETS = {
 };
 
 // Link do GitHub mostrado no telefone
-const GITHUB = 'https://github.com/GabriellaCMaciel';
+const GITHUB = 'https://github.com/GabriellaCunhaa';
 
 // CONTATOS: os ícones flutuantes do celular gigante e a lista do painel "Telefone" usam esta lista.
 // Por enquanto são só os três que importam para quem contrata: GitHub, LinkedIn e e-mail.
 // (Instagram, YouTube, TikTok, WhatsApp e currículo saíram até ficarem prontos; se voltarem, acrescente também o ícone em PH_ICONS, em js/phone.js.)
 // url = o link do perfil. handle = o texto pequeno que aparece na lista do painel.
 const SOCIALS = [
-  { name: 'GitHub',   url: GITHUB, handle: 'GabriellaCMaciel' },
+  { name: 'GitHub',   url: GITHUB, handle: 'GabriellaCunhaa' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/gabriellacmaciel/', handle: 'gabriellacmaciel' },
   { name: 'E-mail',   url: 'mailto:gabriellacunhamaciel@gmail.com', handle: 'gabriellacunhamaciel@gmail.com' }
 ];
@@ -77,17 +77,17 @@ const films = [
     stack: ['Three.js', 'JavaScript', 'Canvas 2D'], color: 0x7b3fe4, color2: 0xff5fa2,
     text: 'O portfólio que você está explorando: um mundo 3D bordado à mão, com biblioteca, gatas, cartas e uma versão simples em texto para leitores de tela.',
     shots: ['assets/filmes/mundo-1.jpg', 'assets/filmes/mundo-2.jpg', 'assets/filmes/mundo-3.jpg', 'assets/filmes/mundo-4.jpg'],
-    url: 'https://gabriellacmaciel.github.io/mundo-swarttz/', repo: 'https://github.com/GabriellaCMaciel/mundo-swarttz' },
+    url: 'https://gabriellacunhaa.github.io/mundo-swarttz/', repo: 'https://github.com/GabriellaCunhaa/mundo-swarttz' },
   { id: 'jc', title: 'JC Resolve', tagline: 'Manutenção residencial com loja e agendamento online', status: 'em produção', year: 2026, plate: 'JC',
     stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL'], color: 0xf2b84b, color2: 0x2f8f6b,
     text: 'Simulação de mercado do curso: site de uma empresa de manutenção residencial, com assistente que entende o problema, loja de materiais, checkout com agendamento de visita e painel administrativo.',
     shots: ['assets/filmes/jc-1.jpg', 'assets/filmes/jc-2.jpg', 'assets/filmes/jc-3.jpg'],
-    url: '', repo: 'https://github.com/GabriellaCMaciel/requirements-engineering-project' }, // o protótipo online mudou de endereço: coloque o link novo em url quando tiver
+    url: '', repo: 'https://github.com/GabriellaCunhaa/requirements-engineering-project' }, // o protótipo online mudou de endereço: coloque o link novo em url quando tiver
   { id: 'pixelinha', title: 'PixeLinha', tagline: 'Transforme qualquer imagem em gráfico de ponto cruz', status: 'em cartaz', year: 2026, plate: 'PIXELIN',
     stack: ['React', 'Python', 'FastAPI', 'Supabase'], color: 0xe78faf, color2: 0xf4d56b,
     text: 'Você escolhe uma foto e recebe o gráfico de ponto cruz com as linhas DMC, a quantidade de novelos e um PDF para imprimir. Projeto full stack.',
     shots: ['assets/filmes/pixelinha-1.jpg', 'assets/filmes/pixelinha-2.jpg'],
-    url: 'https://pixelinha.vercel.app', repo: 'https://github.com/GabriellaCMaciel/pixelinha' },
+    url: 'https://pixelinha.vercel.app', repo: 'https://github.com/GabriellaCunhaa/pixelinha' },
   { id: 'preco', title: 'Não Trabalho de Graça', tagline: 'Uma estimativa de valor por hora, com imposto e férias', status: 'em produção', year: 2026, plate: 'PRECO/H',
     stack: ['React', 'Vite', 'MEI', 'Simples Nacional'], color: 0x37d0c0, color2: 0x5b88b2,
     text: 'Calculadora que estima, a partir dos dados que a pessoa informa, um valor por hora, por dia e por projeto para freelancers brasileiros, com as regras de MEI, autônomo e Simples Nacional de 2026. É uma estimativa para planejamento, não uma recomendação de quanto cobrar.',

@@ -6,6 +6,8 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 > As versões anteriores à 1.2.0 foram numeradas depois, olhando o histórico do Git. As datas e os pontos de cada uma estão nas _tags_ do repositório.
 
 ## [Não lançado]
+### Corrigido
+- Links do GitHub e endereço do site atualizados para o nome de usuário novo (GabriellaCunhaa): o perfil, os repositórios e o endereço antigo do GitHub Pages davam erro depois da troca de nome.
 
 ## [1.7.0] - 2026-11-13
 ### Adicionado
