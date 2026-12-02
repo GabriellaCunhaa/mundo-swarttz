@@ -19,7 +19,7 @@ jobs:
       - name: Buscar contribuições dos últimos 30 dias
         env:
           GH_TOKEN: ${{ github.token }}
-          LOGIN: GabriellaCMaciel
+          LOGIN: ${{ github.repository_owner }}   # dono do repositório: acompanha sozinho se o nome de usuário mudar
         run: |
           FROM=$(date -u -d '29 days ago' +%Y-%m-%dT00:00:00Z)
           TO=$(date -u +%Y-%m-%dT23:59:59Z)
