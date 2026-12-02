@@ -99,7 +99,7 @@ function phoneScreenTex() {
     // lista de contatos (os mesmos três de SOCIALS em config.js)
     darkGlassRR(x, 30, 770, 540, 290, 34);
     put(x, 'Contatos', 64, 828, 300, 32, 800, PH_FONT, '#fff');
-    [['GitHub', 'GabriellaCMaciel', '#2b1b4d'], ['LinkedIn', 'gabriellacmaciel', '#3d7bff'], ['E-mail', 'mande uma mensagem', '#8b4cf0']].forEach(([n, s, c], i) => {
+    [['GitHub', 'GabriellaCunhaa', '#2b1b4d'], ['LinkedIn', 'gabriellacmaciel', '#3d7bff'], ['E-mail', 'mande uma mensagem', '#8b4cf0']].forEach(([n, s, c], i) => {
       const y = 860 + i * 72; rrPath(x, 62, y, 50, 50, 14); x.fillStyle = c; x.fill(); if (i === 0) ghMark(x, 87, y + 25, 32); else if (i === 1) liMark(x, 87, y + 25, 30); else mailMark(x, 87, y + 25, 32);
       put(x, n, 128, y + 35, 150, 30, 800, PH_FONT, '#fff'); put(x, s, 536, y + 35, 240, 26, 700, PH_MONO, 'rgba(255,255,255,0.9)', 'right');
     });
